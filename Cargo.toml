@@ -17,7 +17,7 @@ keywords = ["voronoi-tessellation", "surface-area", "molecules"]
 cxx = "1.0"
 
 [dev-dependencies]
-approx = "0.5"
+approx = "0.7"
 
 [build-dependencies]
 cxx-build = "1.0"
